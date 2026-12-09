@@ -1,0 +1,27 @@
+{
+  "tool": "accounting-controls",
+  "check": "journal",
+  "schema_version": "1.0",
+  "generated_utc": "2026-11-16T09:27:54.945457+00:00",
+  "files": [
+    {
+      "path": "examples/journal.csv",
+      "sha256": "a9eb00d1c061fd3a364239366a19873f9c626dc1d1d4bd865a0576ff19ba69e7"
+    }
+  ],
+  "findings": [],
+  "control_totals": {
+    "journal_lines": 2,
+    "entry_currency_balances": [
+      {
+        "entry_id": "J-001",
+        "currency": "EUR",
+        "debit": "150.00",
+        "credit": "150.00",
+        "difference": "0.00"
+      }
+    ]
+  },
+  "status": "READY",
+  "finding_count": 0
+}

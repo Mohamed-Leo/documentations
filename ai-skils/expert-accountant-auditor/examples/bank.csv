@@ -1,0 +1,2 @@
+bank_txn_id,date,account,currency,amount,direction,source_ref
+B-001,2026-11-16,SANT-EUR,EUR,150.00,IN,SantanderStatement!R12

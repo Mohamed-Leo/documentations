@@ -1,0 +1,2 @@
+payment_id,customer,date,amount_egp,clearance_paid_egp,rate_egp_per_eur,rate_evidence_ref,bank_ref,clearance_evidence_ref,container_refs
+PAY-001,Customer-A,2026-11-16,310000.00,140000.00,61.50,ContractRate!R10,BankStatement!R6,ReleaseReceipt!R3,CNT-001

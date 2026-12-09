@@ -1,0 +1,46 @@
+{
+  "tool": "accounting-controls",
+  "check": "bank",
+  "schema_version": "1.0",
+  "generated_utc": "2026-11-16T09:27:55.856587+00:00",
+  "files": [
+    {
+      "path": "examples/bank.csv",
+      "sha256": "96458838de56862924ab555b3bc158b538eff95543fb6677fd5c47af314311ad"
+    },
+    {
+      "path": "examples/cash-ledger.csv",
+      "sha256": "5c97c4a6a99b9af8e8380b709d178d1572f7733b0da0bc4c04a5a3c8144b05c4"
+    },
+    {
+      "path": "examples/bank-matches.csv",
+      "sha256": "c22ef90f7e7bee57a6fd723553ec4ccf7f0e7491462dab5930c437de417b9b75"
+    }
+  ],
+  "findings": [],
+  "control_totals": {
+    "source_bank_rows": 1,
+    "source_ledger_rows": 1,
+    "source_match_rows": 1,
+    "breakdown": [
+      {
+        "source": "bank",
+        "account": "SANT-EUR",
+        "currency": "EUR",
+        "direction": "IN",
+        "total": "150.00"
+      },
+      {
+        "source": "ledger",
+        "account": "SANT-EUR",
+        "currency": "EUR",
+        "direction": "IN",
+        "total": "150.00"
+      }
+    ],
+    "bank_unmatched": [],
+    "ledger_unmatched": []
+  },
+  "status": "READY",
+  "finding_count": 0
+}

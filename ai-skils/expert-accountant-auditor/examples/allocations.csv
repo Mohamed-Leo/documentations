@@ -1,0 +1,3 @@
+allocation_id,payment_id,invoice_id,payment_amount,invoice_amount,evidence_ref,fx_rate,fx_rate_evidence_ref,third_party_authorization_ref
+ALL-001,PAY-001,INV-001,6150.00,100.00,RemittanceAdvice!R7,61.50,ContractRate!R10,
+ALL-002,PAY-001,INV-002,3075.00,50.00,RemittanceAdvice!R8,61.50,ContractRate!R10,

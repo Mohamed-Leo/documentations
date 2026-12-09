@@ -1,0 +1,35 @@
+{
+  "tool": "accounting-controls",
+  "check": "clearance",
+  "schema_version": "1.0",
+  "generated_utc": "2026-11-16T09:27:56.742186+00:00",
+  "files": [
+    {
+      "path": "examples/receipts.csv",
+      "sha256": "d3600081c5df2d80c9f69ed12d02966641519cc1c3b12dfb2622aa59ba99aee9"
+    }
+  ],
+  "findings": [],
+  "control_totals": {
+    "source_receipt_rows": 1,
+    "valid_split_rows": 1,
+    "gross_egp": "310000.00",
+    "clearance_collected_egp": "140000.00",
+    "goods_egp": "170000.00",
+    "goods_eur_sum_of_rounded_lines": "2764.23",
+    "receipt_splits": [
+      {
+        "payment_id": "PAY-001",
+        "customer": "Customer-A",
+        "amount_egp": "310000.00",
+        "clearance_collected_egp": "140000.00",
+        "goods_egp": "170000.00",
+        "rate_egp_per_eur": "61.50",
+        "goods_eur": "2764.23",
+        "container_refs": "CNT-001"
+      }
+    ]
+  },
+  "status": "READY",
+  "finding_count": 0
+}

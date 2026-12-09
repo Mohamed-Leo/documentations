@@ -1,0 +1,74 @@
+{
+  "tool": "accounting-controls",
+  "check": "receivables",
+  "schema_version": "1.0",
+  "generated_utc": "2026-11-16T09:27:54.058393+00:00",
+  "files": [
+    {
+      "path": "examples/invoices.csv",
+      "sha256": "aae208bff894232dda4eb3c57828a252f72894d4b742e2db49cb05c48f853f04"
+    },
+    {
+      "path": "examples/payments.csv",
+      "sha256": "aeaf00c432057e449ed52558a0108a40d3f9e7b9c6f5b20efc79c44b51234037"
+    },
+    {
+      "path": "examples/allocations.csv",
+      "sha256": "2573bab02c383ea00ebad3c9369f4611dc526c36b4fd9d322fe5fba957beb6fc"
+    }
+  ],
+  "findings": [],
+  "control_totals": {
+    "invoice_currency_totals": [
+      {
+        "currency": "EUR",
+        "invoiced": "150.00",
+        "applied": "150.00",
+        "open": "0.00"
+      }
+    ],
+    "payment_currency_totals": [
+      {
+        "currency": "EGP",
+        "received": "9225.00",
+        "allocated": "9225.00",
+        "unallocated": "0.00"
+      }
+    ],
+    "source_invoice_rows": 2,
+    "source_payment_rows": 1,
+    "source_allocation_rows": 2,
+    "valid_invoices": 2,
+    "valid_payments": 1,
+    "invoice_balances": [
+      {
+        "invoice_id": "INV-001",
+        "customer": "Customer-A",
+        "currency": "EUR",
+        "original": "100.00",
+        "applied": "100.00",
+        "open": "0.00"
+      },
+      {
+        "invoice_id": "INV-002",
+        "customer": "Customer-A",
+        "currency": "EUR",
+        "original": "50.00",
+        "applied": "50.00",
+        "open": "0.00"
+      }
+    ],
+    "payment_balances": [
+      {
+        "payment_id": "PAY-001",
+        "customer": "Customer-A",
+        "currency": "EGP",
+        "original": "9225.00",
+        "allocated": "9225.00",
+        "unallocated": "0.00"
+      }
+    ]
+  },
+  "status": "READY",
+  "finding_count": 0
+}
